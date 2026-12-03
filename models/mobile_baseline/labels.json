@@ -1,0 +1,177 @@
+{
+  "product_labels": [
+    {
+      "product_id": 0,
+      "product_label": "apple",
+      "name_en": "Apple",
+      "name_tr": "Elma"
+    },
+    {
+      "product_id": 1,
+      "product_label": "banana",
+      "name_en": "Banana",
+      "name_tr": "Muz"
+    },
+    {
+      "product_id": 2,
+      "product_label": "bell_pepper",
+      "name_en": "Bell Pepper",
+      "name_tr": "Dolmalık biber"
+    },
+    {
+      "product_id": 3,
+      "product_label": "bitter_gourd",
+      "name_en": "Bitter Gourd",
+      "name_tr": "Acı kavun"
+    },
+    {
+      "product_id": 4,
+      "product_label": "carrot",
+      "name_en": "Carrot",
+      "name_tr": "Havuç"
+    },
+    {
+      "product_id": 5,
+      "product_label": "cucumber",
+      "name_en": "Cucumber",
+      "name_tr": "Salatalık"
+    },
+    {
+      "product_id": 6,
+      "product_label": "eggplant",
+      "name_en": "Eggplant",
+      "name_tr": "Patlıcan"
+    },
+    {
+      "product_id": 7,
+      "product_label": "grape",
+      "name_en": "Grape",
+      "name_tr": "Üzüm"
+    },
+    {
+      "product_id": 8,
+      "product_label": "guava",
+      "name_en": "Guava",
+      "name_tr": "Guava"
+    },
+    {
+      "product_id": 9,
+      "product_label": "jujube",
+      "name_en": "Jujube",
+      "name_tr": "Hünnap"
+    },
+    {
+      "product_id": 10,
+      "product_label": "kaki",
+      "name_en": "Persimmon",
+      "name_tr": "Trabzon hurması"
+    },
+    {
+      "product_id": 11,
+      "product_label": "lime",
+      "name_en": "Lime",
+      "name_tr": "Misket limonu"
+    },
+    {
+      "product_id": 12,
+      "product_label": "mango",
+      "name_en": "Mango",
+      "name_tr": "Mango"
+    },
+    {
+      "product_id": 13,
+      "product_label": "okra",
+      "name_en": "Okra",
+      "name_tr": "Bamya"
+    },
+    {
+      "product_id": 14,
+      "product_label": "orange",
+      "name_en": "Orange",
+      "name_tr": "Portakal"
+    },
+    {
+      "product_id": 15,
+      "product_label": "papaya",
+      "name_en": "Papaya",
+      "name_tr": "Papaya"
+    },
+    {
+      "product_id": 16,
+      "product_label": "peach",
+      "name_en": "Peach",
+      "name_tr": "Şeftali"
+    },
+    {
+      "product_id": 17,
+      "product_label": "pear",
+      "name_en": "Pear",
+      "name_tr": "Armut"
+    },
+    {
+      "product_id": 18,
+      "product_label": "pineapple",
+      "name_en": "Pineapple",
+      "name_tr": "Ananas"
+    },
+    {
+      "product_id": 19,
+      "product_label": "pomegranate",
+      "name_en": "Pomegranate",
+      "name_tr": "Nar"
+    },
+    {
+      "product_id": 20,
+      "product_label": "potato",
+      "name_en": "Potato",
+      "name_tr": "Patates"
+    },
+    {
+      "product_id": 21,
+      "product_label": "strawberry",
+      "name_en": "Strawberry",
+      "name_tr": "Çilek"
+    },
+    {
+      "product_id": 22,
+      "product_label": "tomato",
+      "name_en": "Tomato",
+      "name_tr": "Domates"
+    },
+    {
+      "product_id": 23,
+      "product_label": "watermelon",
+      "name_en": "Watermelon",
+      "name_tr": "Karpuz"
+    }
+  ],
+  "freshness_labels": [
+    "Fresh",
+    "Semi_Fresh",
+    "Rotten"
+  ],
+  "age_target": "elapsed_storage_days; interval midpoint from explicit folder range",
+  "age_labeled_products": [
+    "banana",
+    "bitter_gourd",
+    "cucumber",
+    "eggplant",
+    "orange",
+    "papaya",
+    "pineapple",
+    "tomato"
+  ],
+  "remaining_days_method": "max(0, rotten_start_day - predicted_elapsed_days); reference estimate, not a guarantee",
+  "rotten_horizons": {
+    "banana": 7,
+    "bitter_gourd": 5,
+    "cucumber": 12,
+    "eggplant": 8,
+    "orange": 20,
+    "papaya": 7,
+    "pineapple": 25,
+    "tomato": 24
+  },
+  "image_size": 224,
+  "normalization": "ImageNet mean/std"
+}

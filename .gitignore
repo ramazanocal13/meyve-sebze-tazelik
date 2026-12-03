@@ -1,0 +1,31 @@
+# Local environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+torch_cache/
+.vscode/
+.env
+.env.*
+
+# Original and prepared datasets are not distributed with this repository
+data/
+training_data/
+training_data_v2/
+training_data_mobile/
+sonuclar/
+/ornek_meyve_resim.jpg
+
+# Keep only the best trained checkpoint and its public inference metadata
+models/**
+!models/mobile_baseline/
+models/mobile_baseline/**
+!models/mobile_baseline/best_model.pth
+!models/mobile_baseline/labels.json
+!models/mobile_baseline/best_validation_metrics.json
+!models/mobile_baseline/test_metrics.json
+!models/mobile_baseline/training_log.csv
+
+# Temporary and archive files
+*.tmp
+*.log
+*.zip

@@ -1,0 +1,13 @@
+{
+  "e07e37390573b5f8ab23a5e5f8537d5425ead0c6e47ded2601ce5bc08c938feb": {
+    "remaining_days_max": 1,
+    "source": "Kullanıcının bu fotoğraf için verdiği geri bildirim",
+    "note": "Yalnızca bu dosyanın aynısı için geçerlidir; model ağırlıklarına eğitim olarak eklenmemiştir.",
+    "marked_areas": [
+      {
+        "label": "Kahverengi alan",
+        "points": [[0.20, 0.21], [0.25, 0.18], [0.32, 0.20], [0.38, 0.27], [0.37, 0.33], [0.31, 0.38], [0.24, 0.36], [0.19, 0.30]]
+      }
+    ]
+  }
+}
